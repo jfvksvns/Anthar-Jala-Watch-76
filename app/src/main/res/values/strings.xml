@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anthar-Jala Watch</string>
+    <string name="app_subtitle">Groundwater monitoring and recharge planning for resilient communities.</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="map">Map</string>
+    <string name="recharge">Recharge</string>
+    <string name="alerts">Alerts</string>
+    <string name="stats">Stats</string>
+
+    <!-- Buttons -->
+    <string name="btn_start">Start</string>
+    <string name="btn_log_entry">Log Entry</string>
+    <string name="btn_analyze">Analyze Water Condition</string>
+    <string name="refresh">Refresh</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_title">Anthar-Jala Watch</string>
+    <string name="splash_subtitle">Track borewell health and groundwater status in one place.</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_mobile">Mobile Number</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Log Borewell Entry</string>
+    <string name="log_borewell">New Entry</string>
+    <string name="hint_depth">Depth (in feet)</string>
+    <string name="hint_yield">Yield (litres/hour)</string>
+    <string name="soil_type">Soil Type</string>
+
+    <!-- Alerts -->
+    <string name="no_alerts">No alerts at this moment.</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">Dashboard</string>
+    <string name="total_entries">Total Entries</string>
+    <string name="safe_zones">Safe Zones</string>
+    <string name="medium_zones">Medium Zones</string>
+    <string name="critical_zones">Critical Zones</string>
+
+    <!-- Recharge Guide -->
+    <string name="recharge_title">Recharge Methods</string>
+
+</resources>

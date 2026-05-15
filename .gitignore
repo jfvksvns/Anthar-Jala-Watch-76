@@ -1,0 +1,46 @@
+# Gradle
+.gradle
+build/
+.gradle/
+
+# Android Studio
+.idea/
+.android/
+*.iml
+*.apk
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
+local.properties
+
+# Build
+bin/
+gen/
+out/
+
+# Signing configs
+keystore.properties
+*.jks
+*.keystore
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+*.swp
+*.swo
+*~
+.vscode/
+.gradle/
+.idea/
+
+# Testing
+coverage/
+instrumented/
